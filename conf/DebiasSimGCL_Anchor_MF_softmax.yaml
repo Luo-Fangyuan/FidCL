@@ -1,0 +1,30 @@
+training.set: ./dataset/yelp2018/train.txt
+test.set: ./dataset/yelp2018/test.txt
+
+
+
+model:
+  name: FidCL
+  type: graph
+
+item.ranking.topN: [5,10,20]
+
+embedding.size: 64
+max_epoch: 50
+batch_size: 2048
+learning_rate: 0.001
+reg_lambda: 0.0001
+
+FidCL:
+  n_layers: 3
+  cl_rate: 0.7588418883518618
+  acl_rate: 0.2018673154184938
+  ui_cl_rate: 0.3874620988185039
+  ku: 145
+  ki: 130
+  eps: 0.1
+  tau: 0.20378448024787874
+  beta: 0.011836513247340558
+  usenni: 0
+
+output: ./results/
